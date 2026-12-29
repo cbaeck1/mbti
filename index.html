@@ -49,7 +49,7 @@ a.unit:hover .win{border-color:var(--sun)}
 .axis{display:grid;grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);gap:20px;align-items:center;padding:20px 0;border-top:2px solid var(--line)}
 .axis b{font:40px/1 "Do Hyeon","Malgun Gothic",sans-serif;display:block}.axis>div:last-child{text-align:right}.axis>span{text-align:center;font-weight:600;background:var(--soft);padding:10px 6px;border-radius:8px}
 /* 검사 */
-#test .in{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:clamp(24px,5vw,64px);align-items:center;min-height:min(560px,70vh)}
+#quiz .in{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:clamp(24px,5vw,64px);align-items:center;min-height:min(560px,70vh)}
 progress{appearance:none;width:100%;height:12px;border:0;display:block;margin:12px 0 28px;background:var(--far);border-radius:6px;overflow:hidden}
 progress::-webkit-progress-bar{background:var(--far)}progress::-webkit-progress-value{background:var(--brick)}progress::-moz-progress-bar{background:var(--brick)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
@@ -85,7 +85,7 @@ select{width:100%;min-height:48px;padding:8px 10px;font-size:16px;border:2px sol
 .tip{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:18px 0;border-top:2px solid var(--line)}.tip b{font:26px/1.2 "Do Hyeon","Malgun Gothic",sans-serif}
 .tip small{font-size:14px;color:var(--sub);display:block}
 footer{background:var(--dark);color:#dcefee;font-size:14px}footer p{max-width:85ch}
-@media(max-width:680px){#hero .in,.top,.two,#test .in{grid-template-columns:minmax(0,1fr)}#hero .copy{padding-bottom:0}#test .in{align-items:start}#mini{width:150px;margin:auto}
+@media(max-width:680px){#hero .in,.top,.two,#quiz .in{grid-template-columns:minmax(0,1fr)}#hero .copy{padding-bottom:0}#quiz .in{align-items:start}#mini{width:150px;margin:auto}
 .axis{grid-template-columns:1fr 1fr}.axis>span{grid-column:1/-1;order:-1}.grid{gap:7px}.pair p{padding:14px;font-size:16px}
 .bar{grid-template-columns:1fr 1fr;gap:6px}.bar .track{grid-column:1/-1;order:3}.tip{grid-template-columns:1fr;gap:4px}.cards{grid-template-columns:1fr 1fr;gap:20px 14px}header .logo{width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -108,7 +108,7 @@ footer{background:var(--dark);color:#dcefee;font-size:14px}footer p{max-width:85
   <section class="band"><div class="in"><h2>네 가지 질문이 유형을 정해요</h2><div class="axes" id="axes"></div></div></section>
 </div>
 
-<div data-view="test" hidden><section id="test" class="band sky"><div class="in">
+<div data-view="test" hidden><section id="quiz" class="band sky"><div class="in">
   <div><h1 tabindex="-1" style="font-size:32px" id="qn"></h1><progress id="pg" max="28" value="0" aria-label="진행률"></progress>
     <p>평소의 나는 어느 쪽에 더 가까운가요?</p>
     <div class="pair" aria-live="polite"><p id="qa"></p><p id="qb"></p></div>
